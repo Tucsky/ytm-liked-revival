@@ -1,0 +1,12 @@
+{
+  "name": "ytm-liked-revival",
+  "private": true,
+  "scripts": {
+    "start": "node recover.js",
+    "auth": "node auth.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "googleapis": "^131.0.0"
+  }
+}

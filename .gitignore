@@ -1,0 +1,32 @@
+# Environment variables (contains secrets)
+.env
+
+# Authentication tokens
+ACCESS_TOKEN
+REFRESH_TOKEN
+
+# Recovery state
+.recovery-state.json
+
+# Data files (may contain personal information)
+unlisted-videos.json
+alternatives.json
+found-alternatives.json
+not-found.json
+playlist-failures.json
+search-cache.json
+
+# Old/renamed files
+liked.json
+liked copy.json
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
